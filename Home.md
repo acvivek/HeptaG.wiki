@@ -11,21 +11,21 @@ words.txt is the file used by the game Alpha Beta to pick random words.
 
 In order to change it alter the prg which contains initgraph(...) in the main() function and replace the 3rd argument by the location of the graphics.h header file.Compile & execute in Turbo C++.
 
-![](https://github.com/acvivek/HeptaG/issues/1)
+![](https://cloud.githubusercontent.com/assets/13704236/9560623/ea29fb34-4e3b-11e5-97ed-bd94cb101c89.jpg)
 
 1.BRICKS
 
 The popular Brick breaking or ARKANOID game in which the player moves a paddle to strike a ball against a brick wall thereby breaking it
 Totally there are 50 bricks.
 
-https://github.com/acvivek/HeptaG/issues/3
+![](https://cloud.githubusercontent.com/assets/13704236/9560639/a9e53f06-4e3c-11e5-95bf-2bfcd3322fa2.jpg)
 
 2.CANNON BALL
 
 In this game the player is to strike a tower located at a random distance.The player has to specify the velocity and the angle wrt horizontal the cannon is to be fired .The cannon takes a parabolic path.There are 5 levels & the height of the tower decreases in every level wheras the no. of towers to be hit and points obtained increase.
 If a cannon doesnt hit a tower u lose a life (max 3 per level).
 
-https://github.com/acvivek/HeptaG/issues/5
+![](https://cloud.githubusercontent.com/assets/13704236/9560641/c8197a32-4e3c-11e5-8028-9067733bc0c5.jpg)
 
 3.ALPHA BETA
 
@@ -49,13 +49,13 @@ user gives word QUIT and specifies RIGHT entry
 the computer compares UICK with QUIT ie last 4 letters and gives the result
 A=0 B=2
 
-https://github.com/acvivek/HeptaG/issues/2
+![](https://cloud.githubusercontent.com/assets/13704236/9560638/9b0e8dfc-4e3c-11e5-82d7-e14e39f72230.jpg)
 
 4.NIBBLE
 
 This is a popular game also known as snake or worm(blue object)  in which the player moves the worm around in order to obtain food ( red object)  while doing so the worm should not collide with itself or the boundary which results in loss of life . There are 3 lives per level and 5 levels in all & at each higher level the worm moves faster.
 
-https://github.com/acvivek/HeptaG/issues/8
+![](https://cloud.githubusercontent.com/assets/13704236/9560644/f7d32836-4e3c-11e5-8501-1f1d6678e30f.jpg)
 
 5.BATTLE SHIP
 
@@ -70,14 +70,14 @@ The player clicks on a blank position and after 4 such chances the computer give
 eg. abxc	if 1 A 1B & 1C have been destroyed.
 The player is to give the next set of positions based on the relative positions of the weapons.
 
-https://github.com/acvivek/HeptaG/issues/4
+![](https://cloud.githubusercontent.com/assets/13704236/9560640/b7b52be6-4e3c-11e5-937e-da15b4643464.jpg)
 
 6.GOBBLE
 In this the player 'H' who wears blue color is meant to collect diamonds 'D' (yellow) without colliding with his enemies 'M' (red)who track him down .Collision results in loss of life  of both the enemy and the player .The player can reappear on the other side of the arena .A slow starter also loses out because he is 'gobbled' by his enemies.
 
-https://github.com/acvivek/HeptaG/issues/7
+![](https://cloud.githubusercontent.com/assets/13704236/9560643/ea740a66-4e3c-11e5-8f6a-825db71eda21.jpg)
 
 7.HUNTER
 In the game the player(BROWN) moves a gun around with the aim of shooting the target(RED) which also shoots back .Both adversaries have an initial health of 100 each stationary shootin doesnt help as the target will overpower the stationary player and the player has 150 bullets to shoot.
 
-https://github.com/acvivek/HeptaG/issues/6
+![](https://cloud.githubusercontent.com/assets/13704236/9560642/d7dfbfe4-4e3c-11e5-8cc2-70e16e69b2df.jpg)
